@@ -1,0 +1,40 @@
+> CIDADE A
+ERRO: cidade duplicada
+> CIDADE
+ERRO: argumentos invalidos
+> ESTRADA A Z 10
+ERRO: cidade Z nao encontrada
+> ESTRADA A B abc
+ERRO: argumentos invalidos
+> ESTRADA A B -5
+ERRO: argumentos invalidos
+> ESTRADA A B
+ERRO: argumentos invalidos
+> VIZINHOS Z
+ERRO: cidade Z nao encontrada
+> VIZINHOS A
+B 30
+> VIZINHOS B
+A 30
+C 20
+> ROTA A Z
+ERRO: cidade Z nao encontrada
+> ROTA A
+ERRO: argumentos invalidos
+> ROTA A C
+A -> B -> C (50 km)
+> ROTA C C
+C (0 km)
+> ALCANCE Z
+ERRO: cidade Z nao encontrada
+> ALCANCE C
+A B
+> HASH Z
+ERRO: cidade Z nao encontrada
+> HASH
+ERRO: argumentos invalidos
+> REGIOES
+1 regioes
+Regiao 1: A B C
+> BANANA
+ERRO: comando invalido

@@ -1,0 +1,28 @@
+> VIZINHOS Campinas
+Jundiai 40
+Limeira 55
+Piracicaba 70
+Sao_Paulo 105
+Sorocaba 85
+> ROTA Santos Limeira
+Santos -> Sao_Paulo -> Jundiai -> Campinas -> Limeira (230 km)
+> ROTA Campinas Sao_Paulo
+Campinas -> Jundiai -> Sao_Paulo (100 km)
+> ROTA Sorocaba Piracicaba
+Sorocaba -> Campinas -> Piracicaba (155 km)
+> ROTA Campinas Ubatuba
+SEM ROTA
+> ROTA Paraty Paraty
+Paraty (0 km)
+> ALCANCE Santos
+Campinas Jundiai Limeira Piracicaba Sao_Paulo Sorocaba
+> ALCANCE Ubatuba
+Paraty
+> REGIOES
+2 regioes
+Regiao 1: Campinas Jundiai Limeira Piracicaba Santos Sao_Paulo Sorocaba
+Regiao 2: Paraty Ubatuba
+> HASH Campinas
+Campinas -> posicao 14
+> HASH Santos
+Santos -> posicao 52

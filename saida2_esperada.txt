@@ -1,0 +1,42 @@
+> VIZINHOS Uberlandia
+Araguari 32
+Indianopolis 50
+Itumbiara 150
+Tupaciguara 85
+Uberaba 110
+> VIZINHOS Araxa
+Patrocinio 100
+Sacramento 55
+Uberaba 120
+> ROTA Uberlandia Itumbiara
+Uberlandia -> Tupaciguara -> Itumbiara (140 km)
+> ROTA Uberlandia Araxa
+Uberlandia -> Uberaba -> Araxa (230 km)
+> ROTA Ituiutaba Itumbiara
+Ituiutaba -> Itumbiara (105 km)
+> ROTA Catalao Sacramento
+Catalao -> Araguari -> Uberlandia -> Indianopolis -> Nova_Ponte -> Sacramento (337 km)
+> ROTA Uberlandia Patos_de_Minas
+SEM ROTA
+> ROTA Lagoa_Formosa Carmo_do_Paranaiba
+Lagoa_Formosa -> Carmo_do_Paranaiba (40 km)
+> ALCANCE Uberlandia
+Araguari Araxa Catalao Indianopolis Ituiutaba Itumbiara Monte_Carmelo Nova_Ponte Patrocinio Sacramento Tupaciguara Uberaba
+> ALCANCE Patos_de_Minas
+Carmo_do_Paranaiba Lagoa_Formosa
+> REGIOES
+2 regioes
+Regiao 1: Araguari Araxa Catalao Indianopolis Ituiutaba Itumbiara Monte_Carmelo Nova_Ponte Patrocinio Sacramento Tupaciguara Uberaba Uberlandia
+Regiao 2: Carmo_do_Paranaiba Lagoa_Formosa Patos_de_Minas
+> HASH Uberlandia
+Uberlandia -> posicao 36
+> HASH Araguari
+Araguari -> posicao 15
+> HASH Ituiutaba
+Ituiutaba -> posicao 21
+> HASH Tupaciguara
+Tupaciguara -> posicao 21
+> HASH Uberaba
+Uberaba -> posicao 33
+> HASH Araxa
+Araxa -> posicao 33

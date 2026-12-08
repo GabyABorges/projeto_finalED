@@ -1,0 +1,10 @@
+Teste da hash:      
+gcc -Wall -Wextra -o teste_hash hash.c teste_hash.c
+Teste do grafo:     
+gcc -Wall -Wextra -std=c11 -o teste_grafo grafo.c teste_grafo.c
+Programa completo:  
+gcc -Wall -Wextra -std=c11 -o rotabr main.c grafo.c hash.c
+Execução:           
+./rotabr < entrada1.txt   (ou entrada2.txt, entrada3.txt)
+Todos os testes:    
+make -f Makefile_rotabr test

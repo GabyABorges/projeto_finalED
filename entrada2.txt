@@ -1,0 +1,55 @@
+CIDADE Uberlandia
+CIDADE Araguari
+CIDADE Indianopolis
+CIDADE Nova_Ponte
+CIDADE Tupaciguara
+CIDADE Uberaba
+CIDADE Monte_Carmelo
+CIDADE Ituiutaba
+CIDADE Catalao
+CIDADE Itumbiara
+CIDADE Sacramento
+CIDADE Araxa
+CIDADE Patrocinio
+CIDADE Patos_de_Minas
+CIDADE Carmo_do_Paranaiba
+CIDADE Lagoa_Formosa
+ESTRADA Uberlandia Araguari 32
+ESTRADA Uberlandia Indianopolis 50
+ESTRADA Uberlandia Tupaciguara 85
+ESTRADA Uberlandia Uberaba 110
+ESTRADA Uberlandia Itumbiara 150
+ESTRADA Araguari Monte_Carmelo 80
+ESTRADA Araguari Catalao 120
+ESTRADA Indianopolis Nova_Ponte 45
+ESTRADA Nova_Ponte Uberaba 70
+ESTRADA Nova_Ponte Sacramento 90
+ESTRADA Uberaba Araxa 120
+ESTRADA Sacramento Araxa 55
+ESTRADA Tupaciguara Itumbiara 55
+ESTRADA Tupaciguara Ituiutaba 75
+ESTRADA Ituiutaba Itumbiara 105
+ESTRADA Monte_Carmelo Patrocinio 55
+ESTRADA Patrocinio Araxa 100
+ESTRADA Catalao Itumbiara 105
+ESTRADA Patos_de_Minas Carmo_do_Paranaiba 75
+ESTRADA Patos_de_Minas Lagoa_Formosa 60
+ESTRADA Carmo_do_Paranaiba Lagoa_Formosa 40
+VIZINHOS Uberlandia
+VIZINHOS Araxa
+ROTA Uberlandia Itumbiara
+ROTA Uberlandia Araxa
+ROTA Ituiutaba Itumbiara
+ROTA Catalao Sacramento
+ROTA Uberlandia Patos_de_Minas
+ROTA Lagoa_Formosa Carmo_do_Paranaiba
+ALCANCE Uberlandia
+ALCANCE Patos_de_Minas
+REGIOES
+HASH Uberlandia
+HASH Araguari
+HASH Ituiutaba
+HASH Tupaciguara
+HASH Uberaba
+HASH Araxa
+FIM

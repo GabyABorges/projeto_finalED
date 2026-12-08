@@ -1,0 +1,21 @@
+CC = gcc
+CFLAGS = -Wall -Wextra -std=c11
+
+TARGET = rotabr
+
+.PHONY: all run test clean
+
+all: $(TARGET)
+
+$(TARGET): main.c grafo.c hash.c grafo.h hash.h
+	$(CC) $(CFLAGS) main.c grafo.c hash.c -o $(TARGET)
+
+run: $(TARGET)
+	./$(TARGET)
+
+# roda cada entradaN.txt e compara com saidaN_esperada.txt
+test: $(TARGET)
+	@sh run_testes.sh
+
+clean:
+	rm -f $(TARGET) teste_grafo teste_hash

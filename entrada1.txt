@@ -1,0 +1,31 @@
+CIDADE Campinas
+CIDADE Jundiai
+CIDADE Sao_Paulo
+CIDADE Santos
+CIDADE Sorocaba
+CIDADE Piracicaba
+CIDADE Limeira
+CIDADE Ubatuba
+CIDADE Paraty
+ESTRADA Campinas Jundiai 40
+ESTRADA Jundiai Sao_Paulo 60
+ESTRADA Campinas Sao_Paulo 105
+ESTRADA Sao_Paulo Santos 75
+ESTRADA Sao_Paulo Sorocaba 100
+ESTRADA Campinas Sorocaba 85
+ESTRADA Campinas Piracicaba 70
+ESTRADA Piracicaba Limeira 35
+ESTRADA Campinas Limeira 55
+ESTRADA Ubatuba Paraty 75
+VIZINHOS Campinas
+ROTA Santos Limeira
+ROTA Campinas Sao_Paulo
+ROTA Sorocaba Piracicaba
+ROTA Campinas Ubatuba
+ROTA Paraty Paraty
+ALCANCE Santos
+ALCANCE Ubatuba
+REGIOES
+HASH Campinas
+HASH Santos
+FIM
